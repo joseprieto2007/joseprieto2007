@@ -1,7 +1,8 @@
+
 <p align="center">
   <img
     src="./profile.svg"
     alt="Personal biography and technology stack"
-    width="1010"
+    width="100%"
   >
 </p>
