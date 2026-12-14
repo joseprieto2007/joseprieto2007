@@ -1,3 +1,7 @@
 <p align="center">
-  <img src="./profile.svg" alt="Bilingual profile and technology stack" width="1010">
+  <img
+    src="./profile.svg"
+    alt="Personal biography and technology stack"
+    width="1010"
+  >
 </p>
