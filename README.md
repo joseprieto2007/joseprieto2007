@@ -1,4 +1,3 @@
-
-<p align="right">
-  <img src="./technologies.svg" alt="Tech Stack" width="420">
+<p align="center">
+  <img src="./profile.svg" alt="Bilingual profile and technology stack" width="1010">
 </p>
