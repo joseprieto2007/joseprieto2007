@@ -1,1 +1,204 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="790" viewBox="0 0 1010 790"><style>text{font-family:monospace;font-size:13px;fill:#57606a}.heading{fill:#9a6700;font-weight:bold}.value{fill:#0969da}.name{font-size:25px;font-weight:bold;fill:#24292f}.rule{stroke:#d0d7de}@media(prefers-color-scheme:dark){text{fill:#b1bac4}.heading{fill:#e3b341}.value{fill:#79c0ff}.name{fill:#e6edf3}.rule{stroke:#30363d}}</style><text x="600" y="24" class="heading" text-anchor="start">SYSTEM</text><path class="rule" d="M600 33H995"/><text x="600" y="53" class="" text-anchor="start">OS</text><text x="995" y="53" class="value" text-anchor="end">macOS, Windows</text><text x="600" y="72" class="" text-anchor="start">Desktop</text><text x="995" y="72" class="value" text-anchor="end">Mac mini M4</text><text x="600" y="91" class="" text-anchor="start">Laptop</text><text x="995" y="91" class="value" text-anchor="end">ThinkPad T14 Gen 2</text><text x="600" y="122" class="heading" text-anchor="start">DEVELOPMENT</text><path class="rule" d="M600 131H995"/><text x="600" y="151" class="" text-anchor="start">Languages</text><text x="995" y="151" class="value" text-anchor="end">PHP, JavaScript, SQL, R</text><text x="600" y="170" class="" text-anchor="start">Web</text><text x="995" y="170" class="value" text-anchor="end">HTML, CSS</text><text x="600" y="189" class="" text-anchor="start">Framework</text><text x="995" y="189" class="value" text-anchor="end">Laravel</text><text x="600" y="208" class="" text-anchor="start">Database</text><text x="995" y="208" class="value" text-anchor="end">MySQL</text><text x="600" y="227" class="" text-anchor="start">Architecture</text><text x="995" y="227" class="value" text-anchor="end">MVC</text><text x="600" y="258" class="heading" text-anchor="start">TOOLS</text><path class="rule" d="M600 267H995"/><text x="600" y="287" class="" text-anchor="start">IDE</text><text x="995" y="287" class="value" text-anchor="end">PhpStorm</text><text x="600" y="306" class="" text-anchor="start">Environment</text><text x="995" y="306" class="value" text-anchor="end">Laravel Herd</text><text x="600" y="325" class="" text-anchor="start">Version Control</text><text x="995" y="325" class="value" text-anchor="end">Git, GitHub</text><text x="600" y="344" class="" text-anchor="start">Packages</text><text x="995" y="344" class="value" text-anchor="end">Composer, Homebrew</text><text x="600" y="363" class="" text-anchor="start">Data Analysis</text><text x="995" y="363" class="value" text-anchor="end">RStudio</text><text x="15" y="24" class="heading">ABOUT ME</text><path class="rule" d="M15 34H560"/><text x="15" y="54">Born on October 20, 2007, in Cúcuta, Colombia. I am a Technologist</text><text x="15" y="72">in Software Analysis and Development and a Technician in Software</text><text x="15" y="90">Programming.</text><text x="15" y="116">I started programming at the age of 15, with PHP as my first</text><text x="15" y="134">programming language. What fascinates me about computing is solving</text><text x="15" y="152">problems, experimenting with code, and finding more efficient ways</text><text x="15" y="170">to perform operations.</text><text x="15" y="196">My interests are focused on backend development, data analysis, and</text><text x="15" y="214">the design of structured software solutions. I value creativity,</text><text x="15" y="232">scalability, and security as fundamental principles of software</text><text x="15" y="250">development.</text><text x="15" y="276">I am also interested in technology entrepreneurship. Beyond</text><text x="15" y="294">programming, I enjoy history, electronics, action films, board</text><text x="15" y="312">games, exercise, and meaningful conversations.</text><text x="15" y="338">I am a native Spanish speaker with basic English proficiency,</text><text x="15" y="356">particularly in reading comprehension.</text><text x="15" y="398" class="heading">SOBRE MÍ</text><path class="rule" d="M15 408H560"/><text x="15" y="428">Nací el 20 de octubre de 2007 en Cúcuta, Colombia. Soy tecnólogo en</text><text x="15" y="446">Análisis y Desarrollo de Software y técnico en Programación de</text><text x="15" y="464">Software.</text><text x="15" y="490">Comencé a programar a los 15 años, siendo PHP mi primer lenguaje de</text><text x="15" y="508">programación. Lo que me apasiona de la informática es resolver</text><text x="15" y="526">problemas, experimentar con el código y encontrar maneras más</text><text x="15" y="544">eficientes de realizar las operaciones.</text><text x="15" y="570">Mis intereses se centran en el desarrollo backend, el análisis de</text><text x="15" y="588">datos y la estructuración de soluciones de software. Considero la</text><text x="15" y="606">creatividad, la escalabilidad y la seguridad principios</text><text x="15" y="624">fundamentales del desarrollo de software.</text><text x="15" y="650">También me interesa el emprendimiento tecnológico. Fuera de la</text><text x="15" y="668">programación, disfruto de la historia, la electrónica, las</text><text x="15" y="686">películas de acción, los juegos de mesa, el ejercicio y las</text><text x="15" y="704">conversaciones enriquecedoras.</text><text x="15" y="730">Mi lengua materna es el español y cuento con un nivel básico de</text><text x="15" y="748">inglés, especialmente en comprensión lectora.</text></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1010"
+     height="610"
+     viewBox="0 0 1010 610">
+
+  <style>
+    text {
+      font-family: monospace;
+      font-size: 13px;
+      fill: #57606a;
+    }
+
+    .heading {
+      fill: #9a6700;
+      font-weight: bold;
+    }
+
+    .value {
+      fill: #0969da;
+    }
+
+    .rule {
+      stroke: #d0d7de;
+      stroke-width: 1;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      text {
+        fill: #b1bac4;
+      }
+
+      .heading {
+        fill: #e3b341;
+      }
+
+      .value {
+        fill: #79c0ff;
+      }
+
+      .rule {
+        stroke: #30363d;
+      }
+    }
+  </style>
+
+  <!-- LEFT COLUMN -->
+
+  <!-- ABOUT ME -->
+
+  <g transform="translate(15, 24)">
+
+    <text class="heading">ABOUT ME</text>
+    <path class="rule" d="M0 9 H550"/>
+
+    <text y="30">
+      <tspan x="0" dy="0">I am a Technologist in Software Analysis and Development and a</tspan>
+      <tspan x="0" dy="19">Technician in Software Programming. I started programming at 15,</tspan>
+      <tspan x="0" dy="19">with PHP as my first programming language.</tspan>
+    </text>
+
+    <text y="97">
+      <tspan x="0" dy="0">I am passionate about computing, solving problems, experimenting</tspan>
+      <tspan x="0" dy="19">with code and finding efficient ways to design software solutions.</tspan>
+      <tspan x="0" dy="19">My interests include backend development, data analysis and</tspan>
+      <tspan x="0" dy="19">technology entrepreneurship.</tspan>
+    </text>
+
+    <text y="183">
+      <tspan x="0" dy="0">I value creativity, scalability and security. I have strong</tspan>
+      <tspan x="0" dy="19">leadership, teamwork and communication skills, and value</tspan>
+      <tspan x="0" dy="19">constructive dialogue and collaboration.</tspan>
+    </text>
+
+    <text y="250">
+      <tspan x="0" dy="0">Outside programming, I enjoy history, electronics, video games</tspan>
+      <tspan x="0" dy="19">and physical exercise.</tspan>
+    </text>
+
+  </g>
+
+  <!-- SOBRE MÍ -->
+
+  <g transform="translate(15, 332)">
+
+    <text class="heading">SOBRE MÍ</text>
+    <path class="rule" d="M0 9 H550"/>
+
+    <text y="30">
+      <tspan x="0" dy="0">Soy tecnólogo en Análisis y Desarrollo de Software y técnico en</tspan>
+      <tspan x="0" dy="19">Programación de Software. Comencé a programar a los 15 años,</tspan>
+      <tspan x="0" dy="19">siendo PHP mi primer lenguaje de programación.</tspan>
+    </text>
+
+    <text y="97">
+      <tspan x="0" dy="0">Me apasiona la informática, resolver problemas, experimentar con</tspan>
+      <tspan x="0" dy="19">el código y encontrar formas eficientes de diseñar soluciones.</tspan>
+      <tspan x="0" dy="19">Me interesan el desarrollo backend, el análisis de datos y el</tspan>
+      <tspan x="0" dy="19">emprendimiento tecnológico.</tspan>
+    </text>
+
+    <text y="183">
+      <tspan x="0" dy="0">Valoro la creatividad, la escalabilidad y la seguridad. Tengo</tspan>
+      <tspan x="0" dy="19">buenas capacidades de liderazgo, comunicación y trabajo en</tspan>
+      <tspan x="0" dy="19">equipo. Valoro el diálogo constructivo y la colaboración.</tspan>
+    </text>
+
+    <text y="250">
+      <tspan x="0" dy="0">Fuera de la programación, disfruto de la historia, la electrónica,</tspan>
+      <tspan x="0" dy="19">los videojuegos y la actividad física.</tspan>
+    </text>
+
+  </g>
+
+  <!-- RIGHT COLUMN -->
+
+  <!-- SYSTEM -->
+
+  <g transform="translate(600, 24)">
+
+    <text class="heading">SYSTEM</text>
+    <path class="rule" d="M0 9 H395"/>
+
+    <text y="29">OS</text>
+    <text x="395" y="29" class="value" text-anchor="end">macOS, Windows</text>
+
+    <text y="48">Desktop</text>
+    <text x="395" y="48" class="value" text-anchor="end">Mac mini M4</text>
+
+    <text y="67">Laptop</text>
+    <text x="395" y="67" class="value" text-anchor="end">ThinkPad T14 Gen 2</text>
+
+  </g>
+
+  <!-- DEVELOPMENT -->
+
+  <g transform="translate(600, 122)">
+
+    <text class="heading">DEVELOPMENT</text>
+    <path class="rule" d="M0 9 H395"/>
+
+    <text y="29">Languages</text>
+    <text x="395" y="29" class="value" text-anchor="end">PHP, JavaScript, SQL, R</text>
+
+    <text y="48">Web</text>
+    <text x="395" y="48" class="value" text-anchor="end">HTML, CSS</text>
+
+    <text y="67">Framework</text>
+    <text x="395" y="67" class="value" text-anchor="end">Laravel</text>
+
+    <text y="86">Database</text>
+    <text x="395" y="86" class="value" text-anchor="end">MySQL</text>
+
+    <text y="105">Architecture</text>
+    <text x="395" y="105" class="value" text-anchor="end">MVC</text>
+
+  </g>
+
+  <!-- TOOLS -->
+
+  <g transform="translate(600, 258)">
+
+    <text class="heading">TOOLS</text>
+    <path class="rule" d="M0 9 H395"/>
+
+    <text y="29">IDE</text>
+    <text x="395" y="29" class="value" text-anchor="end">PhpStorm</text>
+
+    <text y="48">Environment</text>
+    <text x="395" y="48" class="value" text-anchor="end">Laravel Herd</text>
+
+    <text y="67">Version Control</text>
+    <text x="395" y="67" class="value" text-anchor="end">Git, GitHub</text>
+
+    <text y="86">Packages</text>
+    <text x="395" y="86" class="value" text-anchor="end">Composer, Homebrew</text>
+
+    <text y="105">Data Analysis</text>
+    <text x="395" y="105" class="value" text-anchor="end">RStudio</text>
+
+  </g>
+
+  <!-- PERSONAL -->
+
+  <g transform="translate(600, 394)">
+
+    <text class="heading">PERSONAL</text>
+    <path class="rule" d="M0 9 H395"/>
+
+    <text y="29">Born</text>
+    <text x="395" y="29" class="value" text-anchor="end">October 20, 2007</text>
+
+    <text y="48">Location</text>
+    <text x="395" y="48" class="value" text-anchor="end">Cúcuta, Colombia</text>
+
+    <text y="67">Spanish</text>
+    <text x="395" y="67" class="value" text-anchor="end">Native</text>
+
+    <text y="86">English</text>
+    <text x="395" y="86" class="value" text-anchor="end">Basic (reading)</text>
+
+  </g>
+
+</svg>
