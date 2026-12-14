@@ -1,33 +1,29 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="850"
-     height="825"
-     viewBox="0 0 850 825">
+     width="950"
+     height="670"
+     viewBox="0 0 950 670">
 
   <style>
     text {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 16px;
-      fill: #24292f;
+      font-family: monospace;
+      font-size: 14px;
+      fill: #424a53;
     }
 
     .heading {
-      font-family: monospace;
-      font-size: 17px;
+      font-size: 15px;
       font-weight: bold;
       fill: #9a6700;
     }
 
     .label {
-      font-family: monospace;
       font-size: 14px;
       fill: #57606a;
     }
 
     .value {
-      font-family: monospace;
       font-size: 14px;
-      font-weight: 500;
       fill: #0969da;
     }
 
@@ -38,7 +34,7 @@
 
     @media (prefers-color-scheme: dark) {
       text {
-        fill: #e6edf3;
+        fill: #c9d1d9;
       }
 
       .heading {
@@ -63,72 +59,69 @@
 
   <!-- ABOUT ME -->
 
-  <g transform="translate(5, 22)">
+  <g transform="translate(8, 22)">
 
     <text class="heading">ABOUT ME</text>
-    <path class="rule" d="M0 12 H465"/>
+    <path class="rule" d="M0 10 H530"/>
 
-    <text y="40">
-      <tspan x="0">I am a Technologist in Software Analysis and</tspan>
-      <tspan x="0" dy="24">Development and a Technician in Software</tspan>
-      <tspan x="0" dy="24">Programming. I started programming at 15,</tspan>
-      <tspan x="0" dy="24">with PHP as my first programming language.</tspan>
+    <text y="34">
+      <tspan x="0">I am a Technologist in Software Analysis and Development</tspan>
+      <tspan x="0" dy="20">and a Technician in Software Programming. I started</tspan>
+      <tspan x="0" dy="20">programming at 15, with PHP as my first programming</tspan>
+      <tspan x="0" dy="20">language.</tspan>
     </text>
 
-    <text y="138">
+    <text y="116">
       <tspan x="0">I am passionate about computing, solving problems,</tspan>
-      <tspan x="0" dy="24">experimenting with code and finding efficient ways</tspan>
-      <tspan x="0" dy="24">to design software solutions.</tspan>
-      <tspan x="0" dy="24">My interests include backend development, data</tspan>
-      <tspan x="0" dy="24">analysis and technology entrepreneurship.</tspan>
+      <tspan x="0" dy="20">experimenting with code and finding efficient ways to</tspan>
+      <tspan x="0" dy="20">design software solutions. My interests include backend</tspan>
+      <tspan x="0" dy="20">development, data analysis and technology entrepreneurship.</tspan>
+    </text>
+
+    <text y="198">
+      <tspan x="0">I value creativity, scalability and security. I have</tspan>
+      <tspan x="0" dy="20">strong leadership, teamwork and communication skills,</tspan>
+      <tspan x="0" dy="20">and value constructive dialogue and collaboration.</tspan>
     </text>
 
     <text y="260">
-      <tspan x="0">I value creativity, scalability and security. I have</tspan>
-      <tspan x="0" dy="24">strong leadership, teamwork and communication</tspan>
-      <tspan x="0" dy="24">skills, and value constructive dialogue and</tspan>
-      <tspan x="0" dy="24">collaboration.</tspan>
-    </text>
-
-    <text y="358">
       <tspan x="0">Outside programming, I enjoy history, electronics,</tspan>
-      <tspan x="0" dy="24">video games and physical exercise.</tspan>
+      <tspan x="0" dy="20">video games and physical exercise.</tspan>
     </text>
 
   </g>
 
   <!-- SOBRE MÍ -->
 
-  <g transform="translate(5, 437)">
+  <g transform="translate(8, 350)">
 
     <text class="heading">SOBRE MÍ</text>
-    <path class="rule" d="M0 12 H465"/>
+    <path class="rule" d="M0 10 H530"/>
 
-    <text y="40">
-      <tspan x="0">Soy tecnólogo en Análisis y Desarrollo de Software</tspan>
-      <tspan x="0" dy="24">y técnico en Programación de Software. Comencé</tspan>
-      <tspan x="0" dy="24">a programar a los 15 años, siendo PHP mi primer</tspan>
-      <tspan x="0" dy="24">lenguaje de programación.</tspan>
+    <text y="34">
+      <tspan x="0">Soy tecnólogo en Análisis y Desarrollo de Software y</tspan>
+      <tspan x="0" dy="20">técnico en Programación de Software. Comencé a programar</tspan>
+      <tspan x="0" dy="20">a los 15 años, siendo PHP mi primer lenguaje de</tspan>
+      <tspan x="0" dy="20">programación.</tspan>
     </text>
 
-    <text y="138">
+    <text y="116">
       <tspan x="0">Me apasiona la informática, resolver problemas,</tspan>
-      <tspan x="0" dy="24">experimentar con el código y encontrar formas</tspan>
-      <tspan x="0" dy="24">eficientes de diseñar soluciones. Me interesan el</tspan>
-      <tspan x="0" dy="24">desarrollo backend, el análisis de datos y el</tspan>
-      <tspan x="0" dy="24">emprendimiento tecnológico.</tspan>
+      <tspan x="0" dy="20">experimentar con el código y encontrar formas eficientes</tspan>
+      <tspan x="0" dy="20">de diseñar soluciones. Me interesan el desarrollo backend,</tspan>
+      <tspan x="0" dy="20">el análisis de datos y el emprendimiento tecnológico.</tspan>
     </text>
 
-    <text y="260">
+    <text y="198">
       <tspan x="0">Valoro la creatividad, la escalabilidad y la seguridad.</tspan>
-      <tspan x="0" dy="24">Tengo buenas capacidades de liderazgo,</tspan>
-      <tspan x="0" dy="24">comunicación y trabajo en equipo. Valoro el diálogo</tspan>
-      <tspan x="0" dy="24">constructivo y la colaboración.</tspan>
+      <tspan x="0" dy="20">Tengo buenas capacidades de liderazgo, comunicación y</tspan>
+      <tspan x="0" dy="20">trabajo en equipo. Valoro el diálogo constructivo y</tspan>
+      <tspan x="0" dy="20">la colaboración.</tspan>
     </text>
 
-    <text y="358">
+    <text y="280">
       <tspan x="0">Fuera de la programación, disfruto de la historia,</tspan>
-      <tspan x="0" dy="24">la electrónica, los videojuegos y la actividad física.</tspan>
+      <tspan x="0" dy="20">la electrónica, los videojuegos y la actividad física.</tspan>
     </text>
 
   </g>
@@ -137,88 +130,88 @@
 
   <!-- SYSTEM -->
 
-  <g transform="translate(495, 22)">
+  <g transform="translate(570, 22)">
 
     <text class="heading">SYSTEM</text>
-    <path class="rule" d="M0 12 H350"/>
+    <path class="rule" d="M0 10 H372"/>
 
-    <text class="label" y="40">OS</text>
-    <text class="value" x="350" y="40" text-anchor="end">macOS, Windows</text>
+    <text class="label" y="34">OS</text>
+    <text class="value" x="372" y="34" text-anchor="end">macOS, Windows</text>
 
-    <text class="label" y="67">Desktop</text>
-    <text class="value" x="350" y="67" text-anchor="end">Mac mini M4</text>
+    <text class="label" y="56">Desktop</text>
+    <text class="value" x="372" y="56" text-anchor="end">Mac mini M4</text>
 
-    <text class="label" y="94">Laptop</text>
-    <text class="value" x="350" y="94" text-anchor="end">ThinkPad T14 Gen 2</text>
+    <text class="label" y="78">Laptop</text>
+    <text class="value" x="372" y="78" text-anchor="end">ThinkPad T14 Gen 2</text>
 
   </g>
 
   <!-- DEVELOPMENT -->
 
-  <g transform="translate(495, 157)">
+  <g transform="translate(570, 136)">
 
     <text class="heading">DEVELOPMENT</text>
-    <path class="rule" d="M0 12 H350"/>
+    <path class="rule" d="M0 10 H372"/>
 
-    <text class="label" y="40">Languages</text>
-    <text class="value" x="350" y="40" text-anchor="end">PHP, JavaScript, SQL, R</text>
+    <text class="label" y="34">Languages</text>
+    <text class="value" x="372" y="34" text-anchor="end">PHP, JavaScript, SQL, R</text>
 
-    <text class="label" y="67">Web</text>
-    <text class="value" x="350" y="67" text-anchor="end">HTML, CSS</text>
+    <text class="label" y="56">Web</text>
+    <text class="value" x="372" y="56" text-anchor="end">HTML, CSS</text>
 
-    <text class="label" y="94">Framework</text>
-    <text class="value" x="350" y="94" text-anchor="end">Laravel</text>
+    <text class="label" y="78">Framework</text>
+    <text class="value" x="372" y="78" text-anchor="end">Laravel</text>
 
-    <text class="label" y="121">Database</text>
-    <text class="value" x="350" y="121" text-anchor="end">MySQL</text>
+    <text class="label" y="100">Database</text>
+    <text class="value" x="372" y="100" text-anchor="end">MySQL</text>
 
-    <text class="label" y="148">Architecture</text>
-    <text class="value" x="350" y="148" text-anchor="end">MVC</text>
+    <text class="label" y="122">Architecture</text>
+    <text class="value" x="372" y="122" text-anchor="end">MVC</text>
 
   </g>
 
   <!-- TOOLS -->
 
-  <g transform="translate(495, 346)">
+  <g transform="translate(570, 294)">
 
     <text class="heading">TOOLS</text>
-    <path class="rule" d="M0 12 H350"/>
+    <path class="rule" d="M0 10 H372"/>
 
-    <text class="label" y="40">IDE</text>
-    <text class="value" x="350" y="40" text-anchor="end">PhpStorm</text>
+    <text class="label" y="34">IDE</text>
+    <text class="value" x="372" y="34" text-anchor="end">PhpStorm</text>
 
-    <text class="label" y="67">Environment</text>
-    <text class="value" x="350" y="67" text-anchor="end">Laravel Herd</text>
+    <text class="label" y="56">Environment</text>
+    <text class="value" x="372" y="56" text-anchor="end">Laravel Herd</text>
 
-    <text class="label" y="94">Version Control</text>
-    <text class="value" x="350" y="94" text-anchor="end">Git, GitHub</text>
+    <text class="label" y="78">Version Control</text>
+    <text class="value" x="372" y="78" text-anchor="end">Git, GitHub</text>
 
-    <text class="label" y="121">Packages</text>
-    <text class="value" x="350" y="121" text-anchor="end">Composer, Homebrew</text>
+    <text class="label" y="100">Packages</text>
+    <text class="value" x="372" y="100" text-anchor="end">Composer, Homebrew</text>
 
-    <text class="label" y="148">Data Analysis</text>
-    <text class="value" x="350" y="148" text-anchor="end">RStudio</text>
+    <text class="label" y="122">Data Analysis</text>
+    <text class="value" x="372" y="122" text-anchor="end">RStudio</text>
 
   </g>
 
   <!-- PERSONAL -->
 
-  <g transform="translate(495, 535)">
+  <g transform="translate(570, 452)">
 
     <text class="heading">PERSONAL</text>
-    <path class="rule" d="M0 12 H350"/>
+    <path class="rule" d="M0 10 H372"/>
 
-    <text class="label" y="40">Born</text>
-    <text class="value" x="350" y="40" text-anchor="end">October 20, 2007</text>
+    <text class="label" y="34">Born</text>
+    <text class="value" x="372" y="34" text-anchor="end">October 20, 2007</text>
 
-    <text class="label" y="67">Location</text>
-    <text class="value" x="350" y="67" text-anchor="end">Cúcuta, Colombia</text>
+    <text class="label" y="56">Location</text>
+    <text class="value" x="372" y="56" text-anchor="end">Cúcuta, Colombia</text>
 
-    <text class="label" y="94">Spanish</text>
-    <text class="value" x="350" y="94" text-anchor="end">Native</text>
+    <text class="label" y="78">Spanish</text>
+    <text class="value" x="372" y="78" text-anchor="end">Native</text>
 
-    <text class="label" y="121">English</text>
-    <text class="value" x="350" y="121" text-anchor="end">Basic (reading)</text>
+    <text class="label" y="100">English</text>
+    <text class="value" x="372" y="100" text-anchor="end">Basic (reading)</text>
 
   </g>
 
