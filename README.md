@@ -1,16 +1,21 @@
-## Hi there 👋
 
-<!--
-**joseprieto2007/joseprieto2007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="right">
 
-Here are some ideas to get you started:
+```text
+joseprieto@github
+--------------------------------------------------
+OS ............................... macOS, Windows
+Host ................................ Mac mini M4
+Languages ............... PHP, JavaScript, SQL, R
+Web ................................... HTML, CSS
+Framework ................................ Laravel
+Database ................................... MySQL
+Architecture ................................. MVC
+Environment .......................... Laravel Herd
+Version Control ....................... Git, GitHub
+Package Manager ............... Composer, Homebrew
+Data Analysis ............................. RStudio
+--------------------------------------------------
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
